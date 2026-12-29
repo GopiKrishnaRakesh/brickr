@@ -1,6 +1,6 @@
 # Brickr — Privacy Policy
 
-_Last updated: [REPLACE: 15 August 2026]_
+_Last updated: 29 December 2026_
 
 Brickr is designed to protect your privacy. This policy explains what the app does and does not do
 with your information.
@@ -13,7 +13,7 @@ on your device.
 ## What Brickr stores (on your device only)
 - The apps you choose to limit and their daily time limits.
 - Your unlock key — the identifier of your NFC tag, or the contents of your QR code.
-- A local log of in-app events (when an app was bricked, unlocked, or an emergency unlock was used)
+- A local log of in-app events (when an app was bricked, unlocked, or, on version 1.0 only, an emergency unlock was used)
   used to calculate your on-device focus score and insights.
 
 This information is kept in a private, sandboxed container on your device (an App Group shared only
@@ -41,4 +41,4 @@ If this policy changes, the updated version will be posted at this URL with a ne
 date.
 
 ## Contact
-Questions? Contact [REPLACE: your name] at **[REPLACE: therandomguykgkr@gmail.com]**.
+Questions? Contact Rakesh Kode at **contact@macupgraded.com**.
